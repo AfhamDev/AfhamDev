@@ -7,8 +7,8 @@
 [![AfhamXProxies](https://img.shields.io/badge/AfhamXProxies-afhamxproxies.xyz-000000?style=for-the-badge)](https://afhamxproxies.xyz)
 [![AfhamXMailz](https://img.shields.io/badge/AfhamXMailz-afhamxmailz.com-000000?style=for-the-badge)](https://afhamxmailz.com)
 [![Discord](https://img.shields.io/badge/Discord-Join-09090b?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/XKM7aZkfCp)
-[![Profile Views](https://komarev.com/ghpvc/?username=AfhamDev&color=18181b&style=for-the-badge&label=VIEWS)](https://github.com/AfhamDev)
-[![GitHub followers](https://img.shields.io/github/followers/AfhamDev?style=for-the-badge&color=18181b&labelColor=09090b)](https://github.com/AfhamDev)
+[![Views](https://komarev.com/ghpvc/?username=AfhamDev&color=18181b&style=for-the-badge&label=VIEWS)](https://github.com/AfhamDev)
+[![Followers](https://img.shields.io/github/followers/AfhamDev?style=for-the-badge&color=18181b&labelColor=09090b)](https://github.com/AfhamDev)
 
 </div>
 
@@ -33,18 +33,6 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-09090b?style=for-the-badge&logo=javascript&logoColor=white)
 ![React](https://img.shields.io/badge/React-09090b?style=for-the-badge&logo=react&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-09090b?style=for-the-badge&logo=linux&logoColor=white)
-![Chrome MV3](https://img.shields.io/badge/Chrome_MV3-09090b?style=for-the-badge&logo=googlechrome&logoColor=white)
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=AfhamDev&hide_border=true&background=09090b&stroke=27272a&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=a1a1aa&currStreakNum=ffffff&sideNums=ffffff&dates=71717a" alt="GitHub Streak" />
-
-<br />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AfhamDev&bg_color=09090b&color=a1a1aa&line=ffffff&point=ffffff&area=true&area_color=27272a&hide_border=true" alt="Contribution Graph" />
+![Chrome](https://img.shields.io/badge/Chrome-09090b?style=for-the-badge&logo=googlechrome&logoColor=white)
 
 </div>
