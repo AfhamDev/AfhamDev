@@ -18,10 +18,10 @@
 
 | Project | Description | Links |
 | --- | --- | --- |
-| **[AfhamXProxies](https://github.com/AfhamDev/AfhamXProxies)** | Global Residential, Mobile & Datacenter proxy network with country, state, and city targeting | [![Site](https://img.shields.io/badge/afhamxproxies.xyz-18181b?style=flat-square)](https://afhamxproxies.xyz) |
-| **[AfhamXProxyExtension](https://github.com/AfhamDev/AfhamXProxyExtension)** | One-click Chrome & Brave proxy manager for Residential, Mobile, and Datacenter IPs across 100+ locations | [![Release](https://img.shields.io/github/v/release/AfhamDev/AfhamXProxyExtension?style=flat-square&color=18181b)](https://github.com/AfhamDev/AfhamXProxyExtension/releases/latest) |
-| **[afhamx-proxy-checker](https://github.com/AfhamDev/afhamx-proxy-checker)** | Multi-threaded Python CLI to verify HTTP/HTTPS proxies for latency, TLS validity, and exit geo | [![Repo](https://img.shields.io/badge/CLI-18181b?style=flat-square)](https://github.com/AfhamDev/afhamx-proxy-checker) |
-| **[afhamxproxies-sdk](https://github.com/AfhamDev/afhamxproxies-sdk)** | Python and Node.js helpers for proxy URLs, sticky sessions, state/city targeting, and Playwright | [![Repo](https://img.shields.io/badge/SDK-18181b?style=flat-square)](https://github.com/AfhamDev/afhamxproxies-sdk) |
+| **[AfhamXProxies](https://github.com/AfhamDev/AfhamXProxies)** | Residential, Mobile & Datacenter proxy network with country, US state, and city targeting | [![Site](https://img.shields.io/badge/afhamxproxies.xyz-18181b?style=flat-square)](https://afhamxproxies.xyz) |
+| **[AfhamXProxyExtension](https://github.com/AfhamDev/AfhamXProxyExtension)** | Chrome & Brave proxy switcher for Residential, Mobile, and Datacenter IPs across 100+ locations | [![Release](https://img.shields.io/github/v/release/AfhamDev/AfhamXProxyExtension?style=flat-square&color=18181b)](https://github.com/AfhamDev/AfhamXProxyExtension/releases/latest) |
+| **[afhamx-proxy-checker](https://github.com/AfhamDev/afhamx-proxy-checker)** | Concurrent HTTP/HTTPS/SOCKS5 proxy checker with TTFB percentiles, TLS validation, and sticky-session verification | [![Repo](https://img.shields.io/badge/CLI-18181b?style=flat-square)](https://github.com/AfhamDev/afhamx-proxy-checker) |
+| **[afhamxproxies-sdk](https://github.com/AfhamDev/afhamxproxies-sdk)** | Python (sync + async) and Node.js SDK with sticky sessions, live pool discovery, and Playwright/Selenium helpers | [![Repo](https://img.shields.io/badge/SDK-18181b?style=flat-square)](https://github.com/AfhamDev/afhamxproxies-sdk) |
 | **[AfhamXMailz](https://github.com/AfhamDev/AfhamXMailz)** | Disposable email service for fast, private inbox workflows | [![Site](https://img.shields.io/badge/afhamxmailz.com-18181b?style=flat-square)](https://afhamxmailz.com) |
 
 ---
