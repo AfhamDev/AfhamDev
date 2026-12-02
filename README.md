@@ -36,3 +36,20 @@
 ![Chrome](https://img.shields.io/badge/Chrome-09090b?style=for-the-badge&logo=googlechrome&logoColor=white)
 
 </div>
+
+---
+
+<div align="center">
+
+<img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AfhamDev&theme=github_dark" alt="" />
+<img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AfhamDev&theme=github_dark" alt="" />
+
+<br />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AfhamDev&theme=github_dark" alt="" />
+
+<br />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=AfhamDev&hide_border=true&background=09090b&stroke=27272a&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=a1a1aa&currStreakNum=ffffff&sideNums=ffffff&dates=71717a" alt="" />
+
+</div>
