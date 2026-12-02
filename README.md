@@ -2,7 +2,7 @@
 
 # AfhamDev
 
-**Systems, Proxy Infrastructure, Browser Privacy Extensions & Automation Tooling**
+**Proxy Infrastructure, Network Tooling & Privacy Software**
 
 [![Website](https://img.shields.io/badge/Website-afhamxproxies.xyz-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://afhamxproxies.xyz)
 [![Profile Views](https://komarev.com/ghpvc/?username=AfhamDev&color=18181b&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/AfhamDev)
@@ -16,9 +16,9 @@
 
 | Project | Description | Links |
 | --- | --- | --- |
-| **[AfhamXProxies](https://github.com/AfhamDev/AfhamXProxies)** | Residential, Mobile, and Datacenter proxy network with country, US state, and city targeting | [![Stars](https://img.shields.io/github/stars/AfhamDev/AfhamXProxies?style=flat-square&color=18181b)](https://github.com/AfhamDev/AfhamXProxies) |
-| **[AfhamXProxyExtension](https://github.com/AfhamDev/AfhamXProxyExtension)** | Monochrome Chrome & Brave MV3 proxy switcher with 3D dotted globe, 109+ flags, state/city drill-down & WebRTC leak guard | [![Release](https://img.shields.io/github/v/release/AfhamDev/AfhamXProxyExtension?style=flat-square&color=18181b)](https://github.com/AfhamDev/AfhamXProxyExtension/releases/latest) |
-| **[AfhamXMailz](https://github.com/AfhamDev/AfhamXMailz)** | Disposable email service built for privacy and fast inbox workflows | [![Stars](https://img.shields.io/github/stars/AfhamDev/AfhamXMailz?style=flat-square&color=18181b)](https://github.com/AfhamDev/AfhamXMailz) |
+| **[AfhamXProxies](https://github.com/AfhamDev/AfhamXProxies)** | Global Residential, Mobile & Datacenter proxy network with country, state, and city targeting | [![Stars](https://img.shields.io/github/stars/AfhamDev/AfhamXProxies?style=flat-square&color=18181b)](https://github.com/AfhamDev/AfhamXProxies) |
+| **[AfhamXProxyExtension](https://github.com/AfhamDev/AfhamXProxyExtension)** | One-click Chrome & Brave proxy manager for Residential, Mobile, and Datacenter IPs across 100+ locations | [![Release](https://img.shields.io/github/v/release/AfhamDev/AfhamXProxyExtension?style=flat-square&color=18181b)](https://github.com/AfhamDev/AfhamXProxyExtension/releases/latest) |
+| **[AfhamXMailz](https://github.com/AfhamDev/AfhamXMailz)** | Disposable email service for fast, private inbox workflows | [![Stars](https://img.shields.io/github/stars/AfhamDev/AfhamXMailz?style=flat-square&color=18181b)](https://github.com/AfhamDev/AfhamXMailz) |
 
 ---
 
